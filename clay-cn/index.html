@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>粘土：中文平台過去 30 日＋last30days 中文版試用判斷</title>
+<style>
+:root{--fg:#1f1e1c;--muted:#6b6863;--bg:#faf9f6;--panel:#fff;--line:#e6e2da;--accent:#c96442;--warn:#b7791f;--r:10px}
+@media (prefers-color-scheme:dark){:root{--fg:#ecebe8;--muted:#a19d96;--bg:#1d1c1a;--panel:#262523;--line:#3a3835;--accent:#e08a63;--warn:#e0b050}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang HK","Noto Sans TC",sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 16px;display:flex;flex-direction:column;gap:20px}
+h1{font-family:Georgia,"Songti TC",serif;font-weight:400;font-size:28px;margin:0}
+.sub,.note{color:var(--muted);font-size:13px;margin:4px 0 0}
+.lead{font-size:18px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.card h3{margin:0;font-size:13px;color:var(--muted);font-weight:500}
+.num{font-family:Georgia,serif;font-size:28px;font-variant-numeric:tabular-nums;margin-top:4px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+h2{font-size:17px;font-weight:600;margin:0 0 10px}
+.chart{position:relative}.chart svg{display:block;width:100%}
+.chart text{fill:var(--muted);font-size:12px}
+.tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.15);border-radius:8px;padding:8px;font-size:12px;max-width:260px;white-space:pre-line;display:none}
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}
+.warn{border-left:3px solid var(--warn);padding-left:10px}
+.bar{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+select{font:inherit;padding:4px 8px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--fg)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:var(--accent)}.cm{color:var(--muted);margin-top:4px}.off{color:var(--warn)}
+.tag{display:inline-block;padding:0 6px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+footer{color:var(--muted);font-size:12px}
+
+.rel{display:inline-block;padding:0 6px;border-radius:999px;font-size:12px;white-space:nowrap;border:1px solid var(--line)}
+.rel-相關{color:#2f7d4f;border-color:#2f7d4f}.rel-離題{color:var(--warn);border-color:var(--warn)}.rel-未確認{color:var(--muted)}
+.verdict table{font-size:13px}.ok{color:#2f7d4f}.bad{color:#b3412f}.mid{color:var(--warn)}
+h2.big{font-size:20px}
+</style></head><body><div class="wrap">
+<header><h1>粘土：中文平台過去 30 日</h1>
+<p class="sub">2026-11-07 至 2026-12-07 · 用 <a href="https://github.com/Jesseovo/last30days-skill-cn">last30days 中文版</a>（冇登入）搜小紅書、B站、抖音、今日頭條 · 2026-12-07 整理 · 英文平台版本：<a href="../polymer-clay-trends/">Polymer clay 過去 30 日熱話</a></p></header>
+
+<p class="lead">搜到 <b id="k-total"></b> 項，<b id="k-rel"></b> 項係真係講手作粘土；B站 播放總數 <b id="k-bv"></b>，但相關嘅片只佔 <b id="k-bvr"></b>，大部分熱度嚟自離題或者未確認嘅片。</p>
+
+<section class="card verdict" id="verdict">
+<h2 class="big">工具判斷：last30days 中文版值唔值得用？</h2>
+<p><b>結論：唔登入嘅話，料太薄，唔建議當日常工具；B站 係唯一穩陣嘅平台。</b></p>
+<h3 style="margin:12px 0 6px;font-size:15px">試咗 3 個題目（唔登入，過去 30 日）</h3>
+<div class="tw"><table>
+<thead><tr><th>題目</th><th>小紅書</th><th>B站</th><th>抖音</th><th>今日頭條</th><th>其他</th></tr></thead>
+<tbody>
+<tr><td>软陶</td><td class="bad">0</td><td class="bad">0</td><td class="bad">0</td><td class="bad">0</td><td>微博、知乎要登入；百度、公眾號 0</td></tr>
+<tr><td>软陶耳环</td><td class="bad">0</td><td class="mid">3</td><td class="mid">9（得 link）</td><td class="bad">0</td><td>只搜咗呢 4 個平台</td></tr>
+<tr><td>粘土（本頁）</td><td class="mid">7（得 link）</td><td class="ok">19（有數字）</td><td class="bad">0</td><td class="mid">5</td><td>只搜咗呢 4 個平台</td></tr>
+</tbody></table></div>
+<h3 style="margin:14px 0 6px;font-size:15px">逐個平台</h3>
+<ul>
+<li><b>B站</b>：<span class="ok">最穩陣</span>。播放、讚好、收藏、日期都齊，唔使登入。</li>
+<li><b>小紅書</b>：<span class="mid">得 link</span>。唔係直接搜小紅書，係經外國搜尋器（DuckDuckGo）間接搵返嚟；冇日期、冇讚好收藏，講唔到係咪真係最近 30 日。</li>
+<li><b>抖音</b>：<span class="bad">唔穩定</span>。同一個方法，一次搵到 9 條，一次 0 條；要完整數字就要登入或者用收費 API（TikHub）。</li>
+<li><b>微博、知乎</b>：<span class="bad">唔登入用唔到</span>。</li>
+<li><b>今日頭條</b>：搵到嘢，但多數係新聞或者科普文（例如「兒童粘土安全標準」），唔係創作者內容；有兩條仲係重複。</li>
+</ul>
+<h3 style="margin:14px 0 6px;font-size:15px">要小心嘅位</h3>
+<ul>
+<li><b>題目字眼影響好大</b>：「软陶」0 條，「粘土」有 31 條。一個字唔同，結果可以差好遠。</li>
+<li><b>「粘土」包好多唔相關嘢</b>：GSC 粘土人（現成公仔）、蠟皮「捏捏」解壓玩具、建築粘土磚都會搜埋入嚟。31 項入面有 10 項離題、3 項未確認（下面表格逐條標咗，係人手睇標題同簡介判斷）。</li>
+<li><b>總數會誤導</b>：B站 播放最高嗰條（約 33 萬）標題係「可愛的 2233娘」，睇唔出係咪粘土作品；佢一條已經佔晒大部分播放。</li>
+<li><b>原因（估）</b>：跑工具嘅雲端電腦喺海外，內地平台多數會擋或者要求登入。喺內地網絡跑，結果可能好啲（未試）。</li>
+</ul>
+<h3 style="margin:14px 0 6px;font-size:15px">登入值唔值得？</h3>
+<p>工具可以用自己個帳戶登入（掃 QR code 或者貼 cookie），咁就會有小紅書、抖音嘅完整數字。代價係帳戶登入證要交俾工具保存，而且平台可能當自動搜尋係違規，最壞情況係封號。<b>建議：唔好用主帳戶；只係睇 trend 嘅話，自己開 app 搜仲穩陣。</b></p>
+<p class="note">對比：英文原版（TikTok＋Reddit）同一日試，搜到 35 項，TikTok 有齊觀看同讚好數字，質素明顯好啲。</p>
+</section>
+
+<section class="cards">
+<div class="card"><h3>總共搜到</h3><div class="num" id="c-total"></div><p class="note">小紅書、B站、今日頭條</p></div>
+<div class="card"><h3>真係講手作粘土</h3><div class="num" id="c-rel"></div><p class="note">人手判斷，見下面表格</p></div>
+<div class="card"><h3>B站 播放（全部）</h3><div class="num" id="c-bv"></div><p class="note">19 條片加埋</p></div>
+<div class="card"><h3>B站 播放（相關嘅片）</h3><div class="num" id="c-bvr"></div><p class="note">剔走離題同未確認</p></div>
+</section>
+
+<section class="card"><h2>內容觀察</h2><ul>
+<li><b>聖誕手工</b>：小紅書搵到嘅多數係粘土聖誕老人、聖誕樹、平安果，同 TikTok 一樣係聖誕做主。</li>
+<li><b>微縮食玩</b>：「冰箱貼食玩」「蘋果下午茶」「香蔥夾心餅乾」，仿真食物中外都熱。</li>
+<li><b>材料測評</b>：「石塑粘土測評」標題話「十萬人看過」（未能核實），器材比較類有人睇。</li>
+<li><b>親子手工</b>：小朋友燭台、親子裝公仔，加上頭條講兒童粘土安全，家長係一個受眾。</li>
+</ul></section>
+
+<div class="grid2">
+<section class="card"><h2>每個平台搵到幾多項</h2><div class="chart" id="ch-src"></div><p class="note">深色＝相關；淺色＝離題或未確認</p></section>
+<section class="card"><h2>B站 相關片播放排名</h2><div class="chart" id="ch-bl"></div></section>
+</div>
+
+<section><h2>全部 31 項（撳標題開原文）</h2>
+<div class="bar"><label for="src">平台</label><select id="src"><option value="">全部</option><option>B站</option><option>小紅書</option><option>今日頭條</option></select>
+<label for="rel">判斷</label><select id="rel"><option value="">全部</option><option>相關</option><option>離題</option><option>未確認</option></select></div>
+<div class="tw"><table><thead><tr><th>平台</th><th>判斷</th><th>日期</th><th>作者</th><th>標題＋簡介</th><th class="n">播放</th><th class="n">讚好</th><th class="n">收藏</th><th class="n">留言</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">小紅書冇日期同互動數字（工具攞唔到）；今日頭條只有閱讀數，而且多數係 0。</p></section>
+<footer>資料來源：last30days 中文版 2026-12-07 搜尋結果（定格，唔會自動更新）。「判斷」一欄係整理者人手睇標題同簡介分類，唔係工具輸出。內容版權屬各原作者，請撳連結睇原文。</footer>
+</div>
+<script>
+const DATA = [{"platform": "小紅書", "id": "XHS3", "date": null, "author": "", "title": "【圣诞手工】 超简单又好玩的圣诞装饰!", "url": "https://www.xiaohongshu.com/explore/69440b59000000001b0241c2", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "用白色轻粘土搓出蓬松波浪 一层层贴上瞬间拥有灵魂白胡子 （秘诀：指尖沾水抹平接缝） 𝗦𝘁𝗲𝗽 𝟯 🦌 给迷路麋鹿装上鹿角! 棕色粘土分四小团 搓成水滴状压出纹理 晾半干再贴更牢固哦 𝗦𝘁𝗲𝗽 𝟰 🎄 圣诞树装饰派对!", "relevance": "相關", "why": ""}, {"platform": "小紅書", "id": "XHS2", "date": null, "author": "", "title": "十万人看过的石塑粘土测评来啦!!", "url": "https://www.xiaohongshu.com/explore/6951dbb4000000001e02c4ab", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "十万人看过的石塑粘土测评来啦!! - 小红书 Cherish 关注 1/9 Cherish 关注 十万人看过的石塑粘土测评来啦!!", "relevance": "相關", "why": ""}, {"platform": "小紅書", "id": "XHS6", "date": null, "author": "", "title": "圣诞节手工｜圣诞树", "url": "https://www.xiaohongshu.com/explore/692ec996000000001e00339c", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "🎅准备：各种颜色的毛线、树棍、粘土 🎄方法： 1️⃣三根木棍绑成三角形 2️⃣在三角形山随意缠绕毛线 3️⃣黄色粘土捏五角星放在树顶端 #瑞吉欧环境 #万物皆可圣诞树 #自然美育 #瑞吉欧艺术 #儿童自然美育 #自然物手工 #圣诞节 #圣诞树 #手工圣诞 ...", "relevance": "相關", "why": ""}, {"platform": "小紅書", "id": "XHS1", "date": null, "author": "", "title": "每天一个治愈粘土手工 -- 萌萌小幽灵", "url": "https://www.xiaohongshu.com/explore/691c45d4000000001b024266", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "南瓜幽灵萌到想咬，恶魔幽灵奶凶奶凶，万圣节摆桌绝了～ ️制作材料： 超轻粘土（白 / 橙 / 绿 / 红 / 黑 / 黄 / 粉）、工具三件套、牙签、丸棒（压腮红用） 👻幽灵基础款・百搭白胖子 Q 弹身体：白色粘土搓圆球→捏成 \"水滴形\"（屁股圆、顶部尖 ...", "relevance": "相關", "why": ""}, {"platform": "小紅書", "id": "XHS7", "date": null, "author": "", "title": "独一无二的烛台|5-6岁", "url": "https://www.xiaohongshu.com/explore/69c7a843000000001b002ee7", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "1️⃣ 脑洞大开：先画烛台设计稿，把想法画在纸上 2️⃣ 动手造物：用超轻黏土把画里的烛台捏成立体作品 3️⃣ 作品展示：孩子拿着自己的设计稿和成品，自信讲解 让孩子从\"小画家\"变身\"小设计师\"，这才是美术课该有的样子呀～#儿童创意美 #美术课件 #幼儿创意美术 #粘土手工", "relevance": "相關", "why": ""}, {"platform": "小紅書", "id": "XHS4", "date": null, "author": "", "title": "自制人偶石塑粘土喷胡粉低成本好物推荐", "url": "https://www.xiaohongshu.com/explore/69ea02b70000000020000803", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "之前刷到有妆师用这个喷罩光，心里想同理是不是可以用来上胡粉呢？遂购入尝试。使用心得是确实价廉物美，而且移动很自由（不过如果像我一样在楼道里喷一定记得要把周围收拾干净哦而且要垫纸板不要喷在地上墙上破坏公共环境）。我家里不方便安装泵，用这个手持可移动的喷枪就相当方便了 ...", "relevance": "相關", "why": ""}, {"platform": "小紅書", "id": "XHS5", "date": null, "author": "", "title": "自制粘土微缩食玩冰箱贴教程之阆中古城美食", "url": "https://www.xiaohongshu.com/explore/69468fe8000000000d036278", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "大家和我一起手工DIY做起来吧，也可以把自己旅途中的回忆用粘土捏成小鼻嘎定格下来，每当看见，恰似身临其境。 #微缩食玩 #粘土食玩教程 #迷你厨房 #自制冰箱贴 #自制食玩 #解压手工 #创意手工 #童趣手工 #阆中美食 编辑于 2025-12-20 加载中", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL2", "date": "2026-12-04", "author": "徐大花xudahua", "title": "可爱的 2233娘~", "url": "https://www.bilibili.com/video/BV1FUknzJEwR", "views": 328810, "likes": 44410, "favorites": 7755, "comments": 1641, "desc": "-", "relevance": "未確認", "why": "標題「可愛的 2233娘」冇講係咪粘土"}, {"platform": "B站", "id": "BL5", "date": "2026-12-05", "author": "猪儿姐的杂货铺", "title": "星铁粘土人脸壳最甜最萌的一集！昔涟GSC粘土人终于公开！涟宝脸在，江山在！Q萌比心的昔涟女儿我笑纳了!", "url": "https://www.bilibili.com/video/BV1cxkYzXEC7", "views": 8805, "likes": 847, "favorites": 92, "comments": 77, "desc": "星铁粘土人脸壳最甜最萌的一集！昔涟GSC粘土人终于公开！涟宝脸在，江山在！Q萌比心的昔涟女儿我笑纳了!", "relevance": "離題", "why": "GSC 粘土人（現成公仔玩具），唔係手作"}, {"platform": "B站", "id": "BL1", "date": "2026-12-06", "author": "爆笑办公室Officia", "title": "粘土盲盒挑战", "url": "https://www.bilibili.com/video/BV126CMzFEW1", "views": 5013, "likes": 131, "favorites": 37, "comments": 25, "desc": "-", "relevance": "未確認", "why": "辦公室搞笑片，未知係咪做手作"}, {"platform": "B站", "id": "BL14", "date": "2026-12-04", "author": "潇儿手工", "title": "用粘土捏小洛克和小剪纸亲子装！这个还原度，大家给我打几分？", "url": "https://www.bilibili.com/video/BV1iPkxz9Ehp", "views": 3323, "likes": 680, "favorites": 110, "comments": 34, "desc": "-", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL15", "date": "2026-12-05", "author": "KG-Area21", "title": "【手工】大佬制作「实验室里的气球狗」写实版粘土场景 | 作者：JackJack Creator", "url": "https://www.bilibili.com/video/BV1YHkaziEvT", "views": 3997, "likes": 129, "favorites": 35, "comments": 2, "desc": "https://youtu.be/YLDACqoSR54 I Made a Balloon Dog Mimic Diorama 作者：JackJack Creator I made a balloon dog mimic in the laboratory diorama Too", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL13", "date": "2026-12-05", "author": "文瑜捏土日记", "title": "🍎比冬天先来的是一盒苹果下午茶✨粘土教程", "url": "https://www.bilibili.com/video/BV14dkYzAEmq", "views": 1376, "likes": 111, "favorites": 96, "comments": 8, "desc": "这次超轻粘土教程里有4款超美味的苹果🍎甜品/蛋糕🍰哟，分别是： ✔️整颗苹果糖🍎 ✔️苹果蛋糕卷🍎 ✔️苹果樱桃布丁🍮 ✔️奶油雪顶苹果糖🍎 每一款甜品/蛋糕🎂🍧的制作方式都治愈又简单！❄️快来一起用粘土DIY起来吧～✨", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL3", "date": "2026-12-06", "author": "鱼鱼的小世界粘土", "title": "用粘土和豆板制作粘土小熊香葱夹心饼干～", "url": "https://www.bilibili.com/video/BV1zvCTzyEjY", "views": 2457, "likes": 26, "favorites": 10, "comments": 0, "desc": "-", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL7", "date": "2026-12-04", "author": "PP和她的手作", "title": "【石塑粘土教程】做一颗永不腐烂的平安果｜圣诞手工", "url": "https://www.bilibili.com/video/BV1iRknz5E1X", "views": 2217, "likes": 58, "favorites": 74, "comments": 1, "desc": "【本期内容】 用石塑粘土制作一颗超逼真的圣诞平安果，从揉泥到上色全流程记录。  圣诞快到了，送朋友一个永远不会坏掉的平安果吧～ 觉得有用的话一键三连是对我最大的支持！  #石塑粘土 #粘土教程 #圣诞手工 #手工DIY", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL11", "date": "2026-12-06", "author": "爆烈-hina的狗", "title": "【GSC】未花(泳装) 粘土人开箱", "url": "https://www.bilibili.com/video/BV1AsCTzHEFS", "views": 445, "likes": 30, "favorites": 6, "comments": 1, "desc": "-", "relevance": "離題", "why": "GSC 粘土人開箱（玩具）"}, {"platform": "B站", "id": "BL9", "date": "2026-12-04", "author": "解压时刻ASMR", "title": "沉浸式捏蜡皮黄油粘土ASMR", "url": "https://www.bilibili.com/video/BV17JkszREjQ", "views": 1661, "likes": 33, "favorites": 26, "comments": 0, "desc": "-", "relevance": "離題", "why": "蠟皮捏捏 ASMR（解壓玩具）"}, {"platform": "B站", "id": "BL17", "date": "2026-12-06", "author": "是时候给大脑做SPA了", "title": "依旧纯享脆皮10分钟😌捏碎巨大的蜡皮粘土🧈🧈🧈", "url": "https://www.bilibili.com/video/BV12PCgzaEe1", "views": 322, "likes": 24, "favorites": 5, "comments": 2, "desc": "转自https://www.youtube.com/watch?v=McgIVSZj3nc 原po：_soxp._ 哇爽！！！老师又更新了 这回蜡皮颜色是淡黄色的捏～", "relevance": "離題", "why": "蠟皮捏捏 ASMR（解壓玩具）"}, {"platform": "B站", "id": "BL4", "date": "2026-12-06", "author": "jiang13238179200", "title": "终于上新脆皮捏捏啦快来看看", "url": "https://www.bilibili.com/video/BV1bnC3z6E8V", "views": 497, "likes": 15, "favorites": 1, "comments": 1, "desc": "-", "relevance": "離題", "why": "脆皮捏捏（解壓玩具）"}, {"platform": "B站", "id": "BL6", "date": "2026-12-06", "author": "懒虫和羊", "title": "【 梨布开泥·三号底胶 】好好玩啊 可惜粘土干掉了…", "url": "https://www.bilibili.com/video/BV1D3CTzcEw8", "views": 134, "likes": 18, "favorites": 3, "comments": 2, "desc": "-", "relevance": "離題", "why": "捏捏玩具開箱"}, {"platform": "B站", "id": "BL8", "date": "2026-12-06", "author": "爱捏泥的迷你胖", "title": "捏～三种软陶小羊头｜新手友好", "url": "https://www.bilibili.com/video/BV1a5C3zyE1R", "views": 191, "likes": 8, "favorites": 8, "comments": 0, "desc": "三款小羊头模具合集 不对称卷毛｜留白百搭｜可拆分脸颊 轻松捏出各式各样小羊！", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL10", "date": "2026-12-02", "author": "WeASMR", "title": "🎧✨超值！粘土挤花袋与五彩泡沫粘土大乱斗！随机小物混入史莱姆，极致治愈声控解压💖🌈", "url": "https://www.bilibili.com/video/BV1tr1ezGEsJ", "views": 843, "likes": 15, "favorites": 14, "comments": 5, "desc": "", "relevance": "離題", "why": "史萊姆／泡沫粘土 ASMR"}, {"platform": "B站", "id": "BL18", "date": "2026-12-07", "author": "懒虫和羊", "title": "【 昏昏·幼稚园毛绒町 】特别特别好玩啊啊 近期top1！", "url": "https://www.bilibili.com/video/BV13ECVzSExv", "views": 36, "likes": 6, "favorites": 0, "comments": 3, "desc": "是昏昏七月份的 记得那个时候我还在看学校哈哈哈哈 一下子到十二月了 当时硬的要死 像石头 现在质地刚刚好 超级好玩啊啊啊啊 粘土已经干掉了 但是我用化妆棉加水包了几天又拯救回来了嘿嘿 戳感嫩嫩的 果然有韩白 起泡能起巨大啊啊啊 手都握不住！ 现在我该纠结要不要买昏昏这批了（思考）", "relevance": "離題", "why": "捏捏玩具開箱"}, {"platform": "B站", "id": "BL16", "date": "2026-12-03", "author": "吃水果的远古木瓜", "title": "玩了快10个月的萌新号到底有啥", "url": "https://www.bilibili.com/video/BV1WckCzSEbF", "views": 271, "likes": 7, "favorites": 2, "comments": 9, "desc": "", "relevance": "未確認", "why": "萌新號回顧，未知內容"}, {"platform": "B站", "id": "BL19", "date": "2026-12-05", "author": "在笑的大哥", "title": "黏土小跳蛙", "url": "https://www.bilibili.com/video/BV1CrkazXEyP", "views": 181, "likes": 2, "favorites": 0, "comments": 3, "desc": "-", "relevance": "相關", "why": ""}, {"platform": "B站", "id": "BL12", "date": "2026-12-06", "author": "魔小尺", "title": "【超轻粘土】《1461》——8", "url": "https://www.bilibili.com/video/BV1CzCPz5EPg", "views": 15, "likes": 2, "favorites": 0, "comments": 2, "desc": "-", "relevance": "相關", "why": ""}, {"platform": "今日頭條", "id": "TT4", "date": "2026-12-06", "author": "博士爱", "title": "多色超轻粘土哪些符合安全标准，儿童手工场景甄别方法", "url": "https://www.toutiao.com/group/7715884073532523023/", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "儿童手工塑形材料的通用安全判定维度面向儿童使用的手工塑形材料，安全属性是选购的核心考量项。国内市场流通的相关产品需首先符合国家3C强制认证的基础要求，若产品同时供应海外市场，则还需满足销售地的安全规范要求，常见的如欧盟EN71系列标准。", "relevance": "相關", "why": ""}, {"platform": "今日頭條", "id": "TT5", "date": "2026-12-05", "author": "秋侠姐", "title": "农村老式粘土皮坨热炕头！老一辈的温暖，现在再也找不到", "url": "https://www.toutiao.com/group/7715327620816896521/", "views": 6, "likes": null, "favorites": null, "comments": null, "desc": "现在农村盖房全是瓷砖、水泥、地暖，干净又暖和，可在老一辈心里，最念的还是小时候老房子的粘土大皮坨热炕头。 七八十年代的农村，没有如今的新式建材，家家户户盖房、盘炕，全靠纯天然的粘土大皮坨。那时候盖老房、盘热炕，都是就地取材，挖地里的黄泥粘土，反复摔打、夯实，做成厚实的大皮坨。", "relevance": "離題", "why": "農村粘土炕頭"}, {"platform": "今日頭條", "id": "TT7", "date": "2026-11-27", "author": "筑说", "title": "烧结砖瓦新标准征求意见，对粘土砖的限制其实没有放松", "url": "https://www.toutiao.com/group/7712775961489588787/", "views": 7, "likes": null, "favorites": null, "comments": null, "desc": "一份设计标准的征求意见，为什么会被读成“松绑”？住建部办公厅11月25日发布通知，国家标准《烧结砖瓦工厂设计标准（局部修订征求意见稿）》向社会公开征求意见。消息在部分行业群里传开后，一种解读迅速出现：烧结砖瓦是不是要“放开”了？这个联想并非毫无来由。", "relevance": "離題", "why": "建築用粘土磚"}, {"platform": "今日頭條", "id": "TT1", "date": "2026-11-26", "author": "博士爱", "title": "如何挑选适合儿童使用的超轻粘土", "url": "https://www.toutiao.com/group/7712178354161549867/", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "随着国内儿童文创玩具市场的不断发展，各类手工创作类产品受到越来越多家庭与教培机构的青睐，家长与采购方在挑选相关产品时，也逐渐从关注价格转向关注产品的安全性、实用性与适配性。", "relevance": "相關", "why": ""}, {"platform": "今日頭條", "id": "TT2", "date": "2026-11-26", "author": "博士爱", "title": "如何挑选适合儿童使用的超轻粘土", "url": "https://www.toutiao.com/group/7712167960047010345/", "views": null, "likes": null, "favorites": null, "comments": null, "desc": "儿童粘土产品的核心选购标准家长及各类采购方选择儿童粘土类产品时，首先应将安全性放在首要位置，需确认产品具备合规的安全资质，是否通过国家相关强制认证，是否符合对应的国际安全检测标准，避免劣质产品存在有害添加、异味过重等问题，对儿童健康造成隐患。", "relevance": "相關", "why": ""}];
+const fmt = (v) => (v == null ? '' : Number(v).toLocaleString('en-US'));
+const short = (v) => v >= 1e6 ? (v/1e6).toFixed(2).replace(/\.?0+$/,'')+'M' : v >= 1e4 ? Math.round(v/1e3)+'K' : fmt(v);
+const set = (id, v) => document.querySelectorAll('#'+id).forEach(e => e.textContent = v);
+const rel = DATA.filter(r => r.relevance === '相關');
+const bl = DATA.filter(r => r.platform === 'B站');
+const bv = bl.reduce((s,r) => s + (r.views||0), 0), bvr = bl.filter(r => r.relevance === '相關').reduce((s,r) => s + (r.views||0), 0);
+set('k-total', DATA.length); set('c-total', DATA.length); set('k-rel', rel.length); set('c-rel', rel.length);
+set('k-bv', fmt(bv)); set('c-bv', fmt(bv)); set('k-bvr', fmt(bvr)); set('c-bvr', fmt(bvr));
+const NS = 'http://www.w3.org/2000/svg';
+function bars(el, rows, label, parts, aria, tipText) {
+  el.innerHTML = ''; const w = el.clientWidth || 300, rowH = 30;
+  const svg = document.createElementNS(NS,'svg'); svg.setAttribute('role','img'); svg.setAttribute('aria-label',aria); el.append(svg);
+  let lw = 0; rows.forEach(r => { const t = document.createElementNS(NS,'text'); t.textContent = label(r); svg.append(t); lw = Math.max(lw, t.getComputedTextLength()); t.remove(); });
+  lw = Math.min(lw + 8, w * 0.45); const tot = r => parts(r).reduce((a,b)=>a+b,0); const max = Math.max(...rows.map(tot), 1), span = Math.max(10, w - lw - 56);
+  const h = rows.length * rowH + 4; svg.setAttribute('viewBox', `0 0 ${w} ${h}`); svg.setAttribute('height', h);
+  const tip = document.createElement('div'); tip.className = 'tip'; el.append(tip);
+  rows.forEach((r, i) => {
+    const g = document.createElementNS(NS,'g'); g.setAttribute('transform', `translate(0,${4 + i*rowH})`);
+    const l = document.createElementNS(NS,'text'); l.setAttribute('x', lw-8); l.setAttribute('y', rowH/2); l.setAttribute('dy','0.35em'); l.setAttribute('text-anchor','end'); l.textContent = label(r); g.append(l);
+    let x = lw; parts(r).forEach((p, j) => { const b = document.createElementNS(NS,'rect'); const bw = p/max*span; b.setAttribute('x', x); b.setAttribute('y', 5); b.setAttribute('height', rowH-10); b.setAttribute('width', bw); b.style.fill = 'var(--accent)'; b.style.opacity = j ? 0.35 : 1; g.append(b); x += bw; });
+    const v = document.createElementNS(NS,'text'); v.setAttribute('x', x+6); v.setAttribute('y', rowH/2); v.setAttribute('dy','0.35em'); v.textContent = short(tot(r)); g.append(v);
+    svg.append(g);
+    let t = l.textContent; while (l.getComputedTextLength() > lw-8 && t.length > 2) { t = t.slice(0,-2); l.textContent = t + '…'; }
+    g.addEventListener('pointermove', ev => { const bx = el.getBoundingClientRect(); tip.style.display = 'block'; tip.textContent = tipText(r);
+      tip.style.left = Math.max(0, Math.min(ev.clientX - bx.left + 12, el.clientWidth - tip.offsetWidth)) + 'px'; tip.style.top = (ev.clientY - bx.top + 12) + 'px'; });
+    g.addEventListener('pointerleave', () => tip.style.display = 'none');
+  });
+}
+function drawCharts() {
+  const by = ['B站','小紅書','今日頭條'].map(p => { const a = DATA.filter(r => r.platform === p); const y = a.filter(r => r.relevance === '相關').length; return {p, y, n: a.length - y}; });
+  bars(document.getElementById('ch-src'), by, r => r.p, r => [r.y, r.n], '每個平台搵到嘅項數，分相關同離題', r => `${r.p}：相關 ${r.y} 項，離題或未確認 ${r.n} 項`);
+  const top = bl.filter(r => r.relevance === '相關' && r.views != null).sort((a,b) => b.views - a.views).slice(0, 8);
+  bars(document.getElementById('ch-bl'), top, r => r.author, r => [r.views], 'B站 相關粘土片播放最多嘅 8 條',
+    r => `${r.author}（${r.date}）\n${fmt(r.views)} 播放 · ${fmt(r.likes)} 讚 · ${fmt(r.favorites)} 收藏\n${r.title}`);
+}
+function drawRows() {
+  const f = document.getElementById('src').value, g = document.getElementById('rel').value, tb = document.getElementById('rows'); tb.innerHTML = '';
+  DATA.filter(r => (!f || r.platform === f) && (!g || r.relevance === g)).forEach(r => {
+    const tr = tb.insertRow();
+    const tag = document.createElement('span'); tag.className = 'tag'; tag.textContent = r.platform; tr.insertCell().append(tag);
+    const rc = tr.insertCell(); const rt = document.createElement('span'); rt.className = 'rel rel-' + r.relevance; rt.textContent = r.relevance; rc.append(rt);
+    tr.insertCell().textContent = r.date || '冇日期'; tr.insertCell().textContent = r.author || '';
+    const ct = tr.insertCell(); const url = String(r.url || '');
+    const a = document.createElement(/^https?:\/\//.test(url) ? 'a' : 'span'); if (a.tagName === 'A') { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+    a.textContent = r.title; ct.append(a);
+    if (r.why) { const o = document.createElement('div'); o.className = 'off'; o.textContent = (r.relevance === '離題' ? '⚠️ 離題：' : '❓ ') + r.why; ct.append(o); }
+    if (r.desc && r.desc !== '-' && r.desc !== r.title) { const c = document.createElement('div'); c.className = 'cm'; c.textContent = r.desc; ct.append(c); }
+    ['views','likes','favorites','comments'].forEach(k => { const c = tr.insertCell(); c.className = 'n'; c.textContent = fmt(r[k]); });
+  });
+}
+document.getElementById('src').addEventListener('change', drawRows); document.getElementById('rel').addEventListener('change', drawRows);
+let rtm; window.addEventListener('resize', () => { clearTimeout(rtm); rtm = setTimeout(drawCharts, 150); });
+drawCharts(); drawRows();
+</script></body></html>
